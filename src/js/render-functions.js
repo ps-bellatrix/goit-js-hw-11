@@ -8,6 +8,7 @@ const lightbox = new GLightbox({
   selector: '.gallery a',
   captionsData: 'data-description',
   captionDelay: 250,
+  loop: true,
 });
 
 export function createGallery(images) {
