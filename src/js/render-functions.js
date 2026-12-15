@@ -6,7 +6,7 @@ const loaderEl = document.querySelector('.loader');
 
 const lightbox = new GLightbox({
   selector: '.gallery a',
-  captionsData: 'alt',
+  captionsData: 'data-description',
   captionDelay: 250,
 });
 
@@ -23,7 +23,8 @@ export function createGallery(images) {
         downloads,
       }) => `
     <li class="gallery-item">
-    <a class="gallery-link" href="${largeImageURL}">
+    <a class="gallery-link" href="${largeImageURL}"
+    data-description="${tags}">
     <img
     class="gallery-image"
     src="${webformatURL}"
@@ -63,9 +64,9 @@ export function clearGallery() {
 }
 
 export function showLoader() {
-  loaderEl.classList.remove('is-hidden');
+  loaderEl.classList.remove('is-active');
 }
 
 export function hideLoader() {
-  loaderEl.classList.add('is-hidden');
+  loaderEl.classList.add('is-active');
 }
