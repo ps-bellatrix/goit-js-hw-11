@@ -64,9 +64,9 @@ export function clearGallery() {
 }
 
 export function showLoader() {
-  loaderEl.classList.remove('is-active');
+  loaderEl.classList.add('is-active');
 }
 
 export function hideLoader() {
-  loaderEl.classList.add('is-active');
+  loaderEl.classList.remove('is-active');
 }
